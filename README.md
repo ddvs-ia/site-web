@@ -1,3 +1,3 @@
 # site-web
 ## nginx
-lien nginx nginx.md
+[nginx](nginx.md)
